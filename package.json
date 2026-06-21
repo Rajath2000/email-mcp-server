@@ -1,7 +1,12 @@
 {
-  "name": "email-mcp-server",
+  "name": "email-mcp-server-rajath2000",
   "version": "1.0.0",
   "type": "module",
+  "mcpName": "io.github.Rajath2000/email-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rajath2000/email-mcp-server.git"
+  },
   "main": "index.js",
   "scripts": {
     "build": "tsc",
@@ -15,12 +20,14 @@
     "@modelcontextprotocol/sdk": "^1.29.0",
     "dotenv": "^17.4.2",
     "imap-simple": "^5.1.0",
-    "mailparser": "^3.9.11"
+    "mailparser": "^3.9.11",
+    "nodemailer": "^9.0.1"
   },
   "devDependencies": {
     "@types/imap-simple": "^4.2.10",
     "@types/mailparser": "^3.4.6",
     "@types/node": "^26.0.0",
+    "@types/nodemailer": "^8.0.1",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
   }
